@@ -1,0 +1,17 @@
+#outer {
+margin: 5em;
+height: 4em;
+border: 1px solid #ff0000;
+position: relative;
+}
+
+
+#inner{
+    width: 6em;
+    height: 4em;
+    background-color: grey;
+    position: absolute;
+    left: 10em;
+    text-align: center;
+    line-height: 4em;
+}
